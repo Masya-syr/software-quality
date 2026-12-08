@@ -21,12 +21,12 @@ defaults:
     uses: actions/checkout@v7
 
   - name: Setup Node.js
-  uses: actions/setup-node@v7
-  with:
-    node-version: '22'
-    cache: npm
-    cache-dependency-path: lb7/package-lock.json
-  
+    uses: actions/setup-node@v7
+    with:
+      node-version: '22'
+      cache: npm
+      cache-dependency-path: lb7/package-lock.json
+    
     - name: Install dependencies
       run: npm ci
     - name: Run ESLint

@@ -1,4 +1,6 @@
 export function calculateOrderTotal(price, quantity) {
+    const unusedValue = 100;
+
     return price * quantity;
 }
 
